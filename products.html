@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produk - Kopi Cagak Melek</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">
+            <i class="fas fa-mug-hot"></i>
+            <span>KOPI CAGAK MELEK</span>
+          </a>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">Tentang Kami</a></li>
+            <li><a href="products.html" class="nav-link active">Produk</a></li>
+            <li>
+              <a href="cart.html" class="nav-link"
+                ><i class="fas fa-shopping-cart"></i> Keranjang
+                <span class="cart-count">0</span></a
+              >
+            </li>
+            <li>
+              <a href="history.html" class="nav-link"
+                ><i class="fas fa-history"></i> Riwayat</a
+              >
+            </li>
+          </ul>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Products Hero Section -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Produk Kami</h1>
+        <p>Temukan berbagai varian kopi berkualitas dari Kopi Cagak Melek</p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <!-- Premium Product -->
+        <div class="product-detail" id="premium">
+          <div class="product-image">
+            <img src="img/PREMIUM.jpeg" alt="Kopi Premium" />
+          </div>
+          <div class="product-info">
+            <span class="product-label premium-label">Premium</span>
+            <h2>Kopi Premium Cagak Melek</h2>
+            <p class="product-price">
+              Rp 35.000 <span class="product-unit">/ 250gr</span>
+            </p>
+            <p class="product-description">
+              Perpaduan sempurna antara biji kopi Arabica dan Robusta dengan
+              roasting medium. Memberikan keseimbangan antara keasaman,
+              kepahitan, dan aroma yang kompleks. Cocok untuk dinikmati kapan
+              saja, baik pagi, siang, maupun malam hari.
+            </p>
+            <div class="product-features">
+              <h3>Karakteristik:</h3>
+              <ul>
+                <li><i class="fas fa-check"></i> Roasting: Medium</li>
+                <li>
+                  <i class="fas fa-check"></i> Rasa: Seimbang antara asam dan
+                  pahit
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Aroma: Kacang-kacangan dengan
+                  hint coklat
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Aftertaste: Panjang dan halus
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Cocok untuk: Semua metode
+                  penyeduhan
+                </li>
+              </ul>
+            </div>
+            <div class="product-quantity">
+              <label for="premium-qty">Jumlah:</label>
+              <div class="quantity-control">
+                <button class="qty-minus" data-product="premium">
+                  <i class="fas fa-minus"></i>
+                </button>
+                <input
+                  type="number"
+                  id="premium-qty"
+                  value="1"
+                  min="1"
+                  max="10"
+                />
+                <button class="qty-plus" data-product="premium">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+            <button
+              class="btn btn-primary add-to-cart"
+              data-product="premium"
+              data-name="Kopi Premium"
+              data-price="35000"
+            >
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+
+        <!-- Robusta Product -->
+        <div class="product-detail" id="robusta">
+          <div class="product-image">
+            <img src="img/ROBUSTA.jpeg" alt="Kopi Robusta" />
+          </div>
+          <div class="product-info">
+            <span class="product-label robusta-label">Robusta</span>
+            <h2>Kopi Robusta Cagak Melek</h2>
+            <p class="product-price">
+              Rp 25.000 <span class="product-unit">/ 250gr</span>
+            </p>
+            <p class="product-description">
+              Kopi dengan karakter kuat, cita rasa pahit pekat, dan kandungan
+              kafein tinggi. Diproses dengan roasting dark untuk menghasilkan
+              kopi yang kuat dan berani. Sangat cocok untuk menemani aktivitas
+              padat dan sebagai penyemangat di pagi hari.
+            </p>
+            <div class="product-features">
+              <h3>Karakteristik:</h3>
+              <ul>
+                <li><i class="fas fa-check"></i> Roasting: Dark</li>
+                <li><i class="fas fa-check"></i> Rasa: Pahit pekat dan kuat</li>
+                <li>
+                  <i class="fas fa-check"></i> Aroma: Earthy dengan hint rempah
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Aftertaste: Berani dan bertahan
+                  lama
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Cocok untuk: Espresso dan French
+                  Press
+                </li>
+              </ul>
+            </div>
+            <div class="product-quantity">
+              <label for="robusta-qty">Jumlah:</label>
+              <div class="quantity-control">
+                <button class="qty-minus" data-product="robusta">
+                  <i class="fas fa-minus"></i>
+                </button>
+                <input
+                  type="number"
+                  id="robusta-qty"
+                  value="1"
+                  min="1"
+                  max="10"
+                />
+                <button class="qty-plus" data-product="robusta">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+            <button
+              class="btn btn-primary add-to-cart"
+              data-product="robusta"
+              data-name="Kopi Robusta"
+              data-price="25000"
+            >
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+
+        <!-- Arabica Product -->
+        <div class="product-detail" id="arabica">
+          <div class="product-image">
+            <img src="img/ARABIKA.jpeg" alt="Kopi Arabica" />
+          </div>
+          <div class="product-info">
+            <span class="product-label arabica-label">Arabica</span>
+            <h2>Kopi Arabica Cagak Melek</h2>
+            <p class="product-price">
+              Rp 30.000 <span class="product-unit">/ 250gr</span>
+            </p>
+            <p class="product-description">
+              Biji kopi pilihan dari dataran tinggi dengan cita rasa asam fruity
+              yang khas, aroma harum, dan aftertaste yang panjang. Diproses
+              dengan roasting light-medium untuk mempertahankan karakteristik
+              asli biji kopi Arabica. Cocok untuk dinikmati dengan metode pour
+              over atau drip.
+            </p>
+            <div class="product-features">
+              <h3>Karakteristik:</h3>
+              <ul>
+                <li><i class="fas fa-check"></i> Roasting: Light-Medium</li>
+                <li>
+                  <i class="fas fa-check"></i> Rasa: Asam fruity dengan
+                  sweetness alami
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Aroma: Floral dan buah-buahan
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Aftertaste: Bersih dan
+                  menyegarkan
+                </li>
+                <li>
+                  <i class="fas fa-check"></i> Cocok untuk: Pour Over, Drip, dan
+                  Aeropress
+                </li>
+              </ul>
+            </div>
+            <div class="product-quantity">
+              <label for="arabica-qty">Jumlah:</label>
+              <div class="quantity-control">
+                <button class="qty-minus" data-product="arabica">
+                  <i class="fas fa-minus"></i>
+                </button>
+                <input
+                  type="number"
+                  id="arabica-qty"
+                  value="1"
+                  min="1"
+                  max="10"
+                />
+                <button class="qty-plus" data-product="arabica">
+                  <i class="fas fa-plus"></i>
+                </button>
+              </div>
+            </div>
+            <button
+              class="btn btn-primary add-to-cart"
+              data-product="arabica"
+              data-name="Kopi Arabica"
+              data-price="30000"
+            >
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <a href="#" class="logo">
+              <i class="fas fa-mug-hot"></i>
+              <span>KOPI CAGAK MELEK</span>
+            </a>
+            <p>
+              Menghadirkan kenikmatan kopi terbaik sejak 2020. Komitmen kami
+              adalah memberikan pengalaman menikmati kopi yang tak terlupakan.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h3>Menu</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">Tentang Kami</a></li>
+              <li><a href="products.html">Produk</a></li>
+              <li><a href="cart.html">Keranjang</a></li>
+              <li><a href="history.html">Riwayat Pembelian</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Kontak Kami</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Desa Kedunggong Kec.Sadang
+              Kab.Kebumen
+            </p>
+            <p><i class="fas fa-phone"></i> 0852-9108-4013</p>
+            <p><i class="fas fa-envelope"></i> info@kopicagakmelek.com</p>
+
+            <!-- Tambahkan bagian media sosial di sini (di bawah kontak) -->
+            <div class="footer-social">
+              <div class="social-icons">
+                <!-- WhatsApp -->
+                <a
+                  href="https://wa.me/6285291084013 "
+                  class="social-icon"
+                  target="_blank"
+                  title="Hubungi via WhatsApp"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>0852-9108-4013</span>
+                </a>
+                <!-- Instagram -->
+                <a
+                  href="https://www.instagram.com/kopi.melek.original"
+                  class="social-icon"
+                  target="_blank"
+                  title="Ikuti Instagram Kami"
+                >
+                  <i class="fab fa-instagram"></i>
+                  <span>@kopi.melek.original</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Kopi Cagak Melek. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

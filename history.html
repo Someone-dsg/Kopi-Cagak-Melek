@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riwayat Pembelian - Kopi Cagak Melek</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="header">
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">
+            <i class="fas fa-mug-hot"></i>
+            <span>KOPI CAGAK MELEK</span>
+          </a>
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">Tentang Kami</a></li>
+            <li><a href="products.html" class="nav-link">Produk</a></li>
+            <li>
+              <a href="cart.html" class="nav-link"
+                ><i class="fas fa-shopping-cart"></i> Keranjang
+                <span class="cart-count">0</span></a
+              >
+            </li>
+            <li>
+              <a href="history.html" class="nav-link active"
+                ><i class="fas fa-history"></i> Riwayat</a
+              >
+            </li>
+          </ul>
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- History Hero Section -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Riwayat Pembelian</h1>
+        <p>Lihat status dan detail pesanan Anda</p>
+      </div>
+    </section>
+
+    <!-- History Section -->
+    <section class="history-section">
+      <div class="container">
+        <div class="history-filter">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="processing">
+            Sedang Diproses
+          </button>
+          <button class="filter-btn" data-filter="shipped">Dikirim</button>
+          <button class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+
+        <!-- Tambahkan ini untuk Delete All Button -->
+        <div class="history-action-bar">
+          <div class="history-info" id="history-info">
+            <span id="history-count">0 pesanan</span>
+          </div>
+          <div class="history-actions">
+            <button
+              class="btn btn-danger"
+              id="delete-all-btn"
+              style="display: none"
+            >
+              <i class="fas fa-trash-alt"></i> Hapus Semua Riwayat
+            </button>
+          </div>
+        </div>
+
+        <div class="history-empty" id="history-empty">
+          <i class="fas fa-history"></i>
+          <h3>Belum ada riwayat pembelian</h3>
+          <p>
+            Anda belum melakukan pembelian apapun. Yuk, mulai belanja kopi
+            favorit Anda!
+          </p>
+          <a href="products.html" class="btn btn-primary">Belanja Sekarang</a>
+        </div>
+
+        <div class="history-list" id="history-list">
+          <!-- History items will be inserted here by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <a href="#" class="logo">
+              <i class="fas fa-mug-hot"></i>
+              <span>KOPI CAGAK MELEK</span>
+            </a>
+            <p>
+              Menghadirkan kenikmatan kopi terbaik sejak 2020. Komitmen kami
+              adalah memberikan pengalaman menikmati kopi yang tak terlupakan.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h3>Menu</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">Tentang Kami</a></li>
+              <li><a href="products.html">Produk</a></li>
+              <li><a href="cart.html">Keranjang</a></li>
+              <li><a href="history.html">Riwayat Pembelian</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Kontak Kami</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Desa Kedunggong Kec.Sadang
+              Kab.Kebumen
+            </p>
+            <p><i class="fas fa-phone"></i> 0852-9108-4013</p>
+            <p><i class="fas fa-envelope"></i> info@kopicagakmelek.com</p>
+
+            <!-- Tambahkan bagian media sosial di sini (di bawah kontak) -->
+            <div class="footer-social">
+              <div class="social-icons">
+                <!-- WhatsApp -->
+                <a
+                  href="https://wa.me/6285291084013 "
+                  class="social-icon"
+                  target="_blank"
+                  title="Hubungi via WhatsApp"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                  <span>0852-9108-4013</span>
+                </a>
+                <!-- Instagram -->
+                <a
+                  href="https://www.instagram.com/kopi.melek.original"
+                  class="social-icon"
+                  target="_blank"
+                  title="Ikuti Instagram Kami"
+                >
+                  <i class="fab fa-instagram"></i>
+                  <span>@kopi.melek.original</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Kopi Cagak Melek. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // History data and functions
+      document.addEventListener("DOMContentLoaded", function () {
+        // Load history data from localStorage
+        const historyData =
+          JSON.parse(localStorage.getItem("orderHistory")) || [];
+        const historyList = document.getElementById("history-list");
+        const historyEmpty = document.getElementById("history-empty");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+
+        // Display history
+        function displayHistory(filter = "all") {
+          const filteredHistory =
+            filter === "all"
+              ? historyData
+              : historyData.filter((order) => order.status === filter);
+
+          if (filteredHistory.length === 0) {
+            historyList.style.display = "none";
+            historyEmpty.style.display = "block";
+          } else {
+            historyList.style.display = "block";
+            historyEmpty.style.display = "none";
+
+            // Sort by date (newest first)
+            filteredHistory.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+            historyList.innerHTML = "";
+
+            filteredHistory.forEach((order) => {
+              const historyItem = document.createElement("div");
+              historyItem.className = `history-item status-${order.status}`;
+
+              let statusText = "";
+              let statusClass = "";
+
+              switch (order.status) {
+                case "processing":
+                  statusText = "Sedang Diproses";
+                  statusClass = "processing";
+                  break;
+                case "shipped":
+                  statusText = "Dikirim";
+                  statusClass = "shipped";
+                  break;
+                case "completed":
+                  statusText = "Selesai";
+                  statusClass = "completed";
+                  break;
+              }
+
+              historyItem.innerHTML = `
+                            <div class="history-header">
+                                <div>
+                                    <h3>Order #${order.id}</h3>
+                                    <p class="history-date">${order.date}</p>
+                                </div>
+                                <span class="status-badge ${statusClass}">${statusText}</span>
+                            </div>
+                            <div class="history-body">
+                                <div class="history-products">
+                                    ${order.items
+                                      .map(
+                                        (item) => `
+                                        <div class="history-product">
+                                            <span class="product-name">${
+                                              item.name
+                                            }</span>
+                                            <span class="product-qty">${
+                                              item.quantity
+                                            } x Rp ${item.price.toLocaleString()}</span>
+                                        </div>
+                                    `
+                                      )
+                                      .join("")}
+                                </div>
+                                <div class="history-total">
+                                    <div class="total-row">
+                                        <span>Total Pembayaran:</span>
+                                        <span class="total-amount">Rp ${order.total.toLocaleString()}</span>
+                                    </div>
+                                    <div class="total-row">
+                                        <span>Metode Pembayaran:</span>
+                                        <span class="payment-method">${
+                                          order.paymentMethod
+                                        }</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="history-footer">
+                                <button class="btn btn-small" onclick="viewOrderDetail('${
+                                  order.id
+                                }')">
+                                    <i class="fas fa-eye"></i> Lihat Detail
+                                </button>
+                            </div>
+                        `;
+
+              historyList.appendChild(historyItem);
+            });
+          }
+        }
+
+        // Initial display
+        displayHistory();
+
+        // Filter buttons
+        filterButtons.forEach((button) => {
+          button.addEventListener("click", function () {
+            // Remove active class from all buttons
+            filterButtons.forEach((btn) => btn.classList.remove("active"));
+
+            // Add active class to clicked button
+            this.classList.add("active");
+
+            // Display filtered history
+            const filter = this.getAttribute("data-filter");
+            displayHistory(filter);
+          });
+        });
+      });
+
+      // Function to view order details
+      function viewOrderDetail(orderId) {
+        alert(`Detail order #${orderId} akan ditampilkan di sini.`);
+        // In a real application, this would open a modal or redirect to a detail page
+      }
+    </script>
+  </body>
+</html>
